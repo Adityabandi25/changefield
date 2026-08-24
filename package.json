@@ -1,0 +1,49 @@
+{
+  "name": "changeshield",
+  "version": "0.1.0",
+  "description": "Intelligent test-impact analysis for CI/CD. Analyzes Git diffs and selects only the tests likely to be affected.",
+  "type": "module",
+  "bin": {
+    "changeshield": "./dist/cli/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli/index.ts",
+    "analyze": "tsx src/cli/index.ts analyze",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint src --ext .ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "boxen": "^7.1.1",
+    "chalk": "^5.3.0",
+    "commander": "^11.1.0",
+    "fast-glob": "^3.3.2",
+    "ora": "^8.0.1",
+    "simple-git": "^3.21.0",
+    "ts-morph": "^28.0.0",
+    "tsconfig-paths": "^4.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@vitest/coverage-v8": "^1.2.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3",
+    "vitest": "^1.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "testing",
+    "ci",
+    "test-impact-analysis",
+    "git",
+    "playwright",
+    "vitest"
+  ],
+  "author": "",
+  "license": "MIT"
+}
