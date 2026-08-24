@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "tests": {
+    "tests/unit/dependencyGraph.test.ts": {
+      "testPath": "tests/unit/dependencyGraph.test.ts",
+      "executions": [
+        {
+          "timestamp": "2026-08-24T10:16:18.208Z",
+          "durationMs": 1797,
+          "passed": true,
+          "commit": "209c84c1147dc567bef9403d858a5be50120ff9f"
+        },
+        {
+          "timestamp": "2026-08-24T10:15:34.497Z",
+          "durationMs": 1591,
+          "passed": false,
+          "commit": "209c84c1147dc567bef9403d858a5be50120ff9f"
+        },
+        {
+          "timestamp": "2026-08-24T09:33:51.821Z",
+          "durationMs": 670,
+          "passed": true,
+          "commit": "209c84c1147dc567bef9403d858a5be50120ff9f"
+        },
+        {
+          "timestamp": "2026-08-24T09:01:18.890Z",
+          "durationMs": 791,
+          "passed": true,
+          "commit": "209c84c1147dc567bef9403d858a5be50120ff9f"
+        }
+      ],
+      "averageDurationMs": 1212.25,
+      "failureCount": 1,
+      "totalRuns": 4,
+      "failureRate": 0.25,
+      "isFlaky": true
+    },
+    "tests/unit/riskScore.test.ts": {
+      "testPath": "tests/unit/riskScore.test.ts",
+      "executions": [
+        {
+          "timestamp": "2026-08-24T10:16:18.208Z",
+          "durationMs": 1797,
+          "passed": true,
+          "commit": "209c84c1147dc567bef9403d858a5be50120ff9f"
+        },
+        {
+          "timestamp": "2026-08-24T10:15:34.498Z",
+          "durationMs": 1591,
+          "passed": false,
+          "commit": "209c84c1147dc567bef9403d858a5be50120ff9f"
+        },
+        {
+          "timestamp": "2026-08-24T09:33:51.823Z",
+          "durationMs": 670,
+          "passed": true,
+          "commit": "209c84c1147dc567bef9403d858a5be50120ff9f"
+        },
+        {
+          "timestamp": "2026-08-24T09:01:18.892Z",
+          "durationMs": 791,
+          "passed": true,
+          "commit": "209c84c1147dc567bef9403d858a5be50120ff9f"
+        }
+      ],
+      "averageDurationMs": 1212.25,
+      "failureCount": 1,
+      "totalRuns": 4,
+      "failureRate": 0.25,
+      "isFlaky": true
+    },
+    "tests/unit/testMapper.test.ts": {
+      "testPath": "tests/unit/testMapper.test.ts",
+      "executions": [
+        {
+          "timestamp": "2026-08-24T10:16:18.208Z",
+          "durationMs": 1797,
+          "passed": true,
+          "commit": "209c84c1147dc567bef9403d858a5be50120ff9f"
+        },
+        {
+          "timestamp": "2026-08-24T10:15:34.498Z",
+          "durationMs": 1591,
+          "passed": false,
+          "commit": "209c84c1147dc567bef9403d858a5be50120ff9f"
+        },
+        {
+          "timestamp": "2026-08-24T09:33:51.823Z",
+          "durationMs": 670,
+          "passed": true,
+          "commit": "209c84c1147dc567bef9403d858a5be50120ff9f"
+        },
+        {
+          "timestamp": "2026-08-24T09:01:18.892Z",
+          "durationMs": 791,
+          "passed": true,
+          "commit": "209c84c1147dc567bef9403d858a5be50120ff9f"
+        }
+      ],
+      "averageDurationMs": 1212.25,
+      "failureCount": 1,
+      "totalRuns": 4,
+      "failureRate": 0.25,
+      "isFlaky": true
+    }
+  }
+}

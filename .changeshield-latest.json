@@ -1,0 +1,239 @@
+{
+  "changeSet": {
+    "files": [
+      {
+        "path": "C:\\Users\\adity\\Downloads\\changefield\\.changeshield-latest.json",
+        "relativePath": ".changeshield-latest.json",
+        "status": "modified",
+        "changedLines": [],
+        "additions": 0,
+        "deletions": 898
+      },
+      {
+        "path": "C:\\Users\\adity\\Downloads\\changefield\\examples\\demo-app\\src\\utils\\dummy.ts",
+        "relativePath": "examples/demo-app/src/utils/dummy.ts",
+        "status": "modified",
+        "changedLines": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "additions": 16,
+        "deletions": 0
+      }
+    ],
+    "commit": "10e8783 medium",
+    "branch": "master",
+    "baseBranch": "HEAD~1"
+  },
+  "config": {
+    "testPatterns": [
+      "**/*.spec.ts",
+      "**/*.test.ts",
+      "e2e/**/*.spec.ts"
+    ],
+    "ignorePatterns": [
+      "**/node_modules/**",
+      "**/dist/**",
+      "**/.git/**"
+    ],
+    "sourceRoot": "src",
+    "testRoot": "tests",
+    "baseBranch": "main",
+    "modes": {
+      "safe": {
+        "transitiveDepth": 5,
+        "includeDirectoryMatch": true,
+        "includeNameMatch": true,
+        "includeImportChain": true
+      },
+      "balanced": {
+        "transitiveDepth": 3,
+        "includeDirectoryMatch": true,
+        "includeNameMatch": true,
+        "includeImportChain": true
+      },
+      "aggressive": {
+        "transitiveDepth": 1,
+        "includeDirectoryMatch": false,
+        "includeNameMatch": true,
+        "includeImportChain": true
+      }
+    },
+    "criticalPaths": [
+      "payment",
+      "auth",
+      "checkout"
+    ]
+  },
+  "allTests": [
+    {
+      "path": "C:/Users/adity/Downloads/changefield/tests/unit/dependencyGraph.test.ts",
+      "relativePath": "tests/unit/dependencyGraph.test.ts",
+      "imports": [],
+      "framework": "vitest"
+    },
+    {
+      "path": "C:/Users/adity/Downloads/changefield/tests/unit/riskScore.test.ts",
+      "relativePath": "tests/unit/riskScore.test.ts",
+      "imports": [],
+      "framework": "vitest"
+    },
+    {
+      "path": "C:/Users/adity/Downloads/changefield/tests/unit/testMapper.test.ts",
+      "relativePath": "tests/unit/testMapper.test.ts",
+      "imports": [],
+      "framework": "vitest"
+    },
+    {
+      "path": "C:/Users/adity/Downloads/changefield/examples/demo-app/tests/cart/cartService.spec.ts",
+      "relativePath": "examples/demo-app/tests/cart/cartService.spec.ts",
+      "imports": [],
+      "framework": "vitest"
+    },
+    {
+      "path": "C:/Users/adity/Downloads/changefield/examples/demo-app/tests/checkout/checkoutService.spec.ts",
+      "relativePath": "examples/demo-app/tests/checkout/checkoutService.spec.ts",
+      "imports": [],
+      "framework": "vitest"
+    },
+    {
+      "path": "C:/Users/adity/Downloads/changefield/examples/demo-app/tests/inventory/inventoryService.spec.ts",
+      "relativePath": "examples/demo-app/tests/inventory/inventoryService.spec.ts",
+      "imports": [],
+      "framework": "vitest"
+    },
+    {
+      "path": "C:/Users/adity/Downloads/changefield/examples/demo-app/tests/notification/notificationService.spec.ts",
+      "relativePath": "examples/demo-app/tests/notification/notificationService.spec.ts",
+      "imports": [],
+      "framework": "vitest"
+    },
+    {
+      "path": "C:/Users/adity/Downloads/changefield/examples/demo-app/tests/payment/paymentService.spec.ts",
+      "relativePath": "examples/demo-app/tests/payment/paymentService.spec.ts",
+      "imports": [],
+      "framework": "vitest"
+    },
+    {
+      "path": "C:/Users/adity/Downloads/changefield/examples/demo-app/tests/user/userService.spec.ts",
+      "relativePath": "examples/demo-app/tests/user/userService.spec.ts",
+      "imports": [],
+      "framework": "vitest"
+    },
+    {
+      "path": "C:/Users/adity/Downloads/changefield/examples/demo-app/tests/utils/formatter.spec.ts",
+      "relativePath": "examples/demo-app/tests/utils/formatter.spec.ts",
+      "imports": [],
+      "framework": "vitest"
+    },
+    {
+      "path": "C:/Users/adity/Downloads/changefield/examples/demo-app/tests/utils/validator.spec.ts",
+      "relativePath": "examples/demo-app/tests/utils/validator.spec.ts",
+      "imports": [],
+      "framework": "vitest"
+    }
+  ],
+  "affectedTests": [
+    {
+      "path": "C:/Users/adity/Downloads/changefield/tests/unit/dependencyGraph.test.ts",
+      "relativePath": "tests/unit/dependencyGraph.test.ts",
+      "imports": [],
+      "framework": "vitest",
+      "reason": "Directory match: . → tests/unit",
+      "confidence": "medium"
+    },
+    {
+      "path": "C:/Users/adity/Downloads/changefield/tests/unit/riskScore.test.ts",
+      "relativePath": "tests/unit/riskScore.test.ts",
+      "imports": [],
+      "framework": "vitest",
+      "reason": "Directory match: . → tests/unit",
+      "confidence": "medium"
+    },
+    {
+      "path": "C:/Users/adity/Downloads/changefield/tests/unit/testMapper.test.ts",
+      "relativePath": "tests/unit/testMapper.test.ts",
+      "imports": [],
+      "framework": "vitest",
+      "reason": "Directory match: . → tests/unit",
+      "confidence": "medium"
+    }
+  ],
+  "skippedTests": [
+    {
+      "path": "C:/Users/adity/Downloads/changefield/examples/demo-app/tests/cart/cartService.spec.ts",
+      "relativePath": "examples/demo-app/tests/cart/cartService.spec.ts",
+      "imports": [],
+      "framework": "vitest"
+    },
+    {
+      "path": "C:/Users/adity/Downloads/changefield/examples/demo-app/tests/checkout/checkoutService.spec.ts",
+      "relativePath": "examples/demo-app/tests/checkout/checkoutService.spec.ts",
+      "imports": [],
+      "framework": "vitest"
+    },
+    {
+      "path": "C:/Users/adity/Downloads/changefield/examples/demo-app/tests/inventory/inventoryService.spec.ts",
+      "relativePath": "examples/demo-app/tests/inventory/inventoryService.spec.ts",
+      "imports": [],
+      "framework": "vitest"
+    },
+    {
+      "path": "C:/Users/adity/Downloads/changefield/examples/demo-app/tests/notification/notificationService.spec.ts",
+      "relativePath": "examples/demo-app/tests/notification/notificationService.spec.ts",
+      "imports": [],
+      "framework": "vitest"
+    },
+    {
+      "path": "C:/Users/adity/Downloads/changefield/examples/demo-app/tests/payment/paymentService.spec.ts",
+      "relativePath": "examples/demo-app/tests/payment/paymentService.spec.ts",
+      "imports": [],
+      "framework": "vitest"
+    },
+    {
+      "path": "C:/Users/adity/Downloads/changefield/examples/demo-app/tests/user/userService.spec.ts",
+      "relativePath": "examples/demo-app/tests/user/userService.spec.ts",
+      "imports": [],
+      "framework": "vitest"
+    },
+    {
+      "path": "C:/Users/adity/Downloads/changefield/examples/demo-app/tests/utils/formatter.spec.ts",
+      "relativePath": "examples/demo-app/tests/utils/formatter.spec.ts",
+      "imports": [],
+      "framework": "vitest"
+    },
+    {
+      "path": "C:/Users/adity/Downloads/changefield/examples/demo-app/tests/utils/validator.spec.ts",
+      "relativePath": "examples/demo-app/tests/utils/validator.spec.ts",
+      "imports": [],
+      "framework": "vitest"
+    }
+  ],
+  "impactPercentage": 27.3,
+  "risk": "HIGH",
+  "riskScore": 69,
+  "breakdown": {
+    "changeSizeScore": 30,
+    "fileCountScore": 10,
+    "criticalPathScore": 0,
+    "impactRatioScore": 4,
+    "coverageScore": 10,
+    "flakyScore": 15
+  },
+  "mode": "balanced",
+  "repoRoot": "C:/Users/adity/Downloads/changefield"
+}
